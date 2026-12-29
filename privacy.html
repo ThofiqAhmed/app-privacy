@@ -54,12 +54,12 @@
 <body>
 
 <div class="container">
-    <h1>Privacy Policy for Data Table</h1>
-    <p><strong>Last Updated:</strong> October 11, 2025</p>
+    <h1>Privacy Policy for Business Card Scanner</h1>
+    <p><strong>Last Updated:</strong> July 28, 2026</p>
 
     <h2>1. Introduction</h2>
     <p>
-        Welcome to Data Table ("we," "our," "us"). We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application (the "Application"). Please read this privacy policy carefully. If you do not agree with the terms of this privacy policy, please do not access the application.
+        Welcome to Business Card Scanner ("we," "our," "us"). We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application (the "Application"). Please read this privacy policy carefully. If you do not agree with the terms of this privacy policy, please do not access the application.
     </p>
     <p>
         We reserve the right to make changes to this Privacy Policy at any time and for any reason. We will alert you about any changes by updating the "Last Updated" date of this Privacy Policy. You are encouraged to periodically review this Privacy Policy to stay informed of updates.
@@ -75,17 +75,37 @@
         Personally identifiable information, such as your name, email address, and telephone number, that you voluntarily give to us when you register with the Application. You are under no obligation to provide us with personal information of any kind; however, your refusal to do so may prevent you from using certain features of the Application.
     </p>
 
-    <h3>b) Financial Data</h3>
+    <h3>b) Financial Data / In-App Purchases</h3>
     <p>
-        We do not directly collect or store any financial information. All financial information related to payments and subscriptions is collected and processed by our third-party payment processor, <strong>Razorpay</strong>. We encourage you to review their privacy policy and contact them directly for responses to your questions. We only receive a token or confirmation of payment status from Razorpay.
+        We do not collect or store any financial or payment information. Optional in-app purchases (such as the one-time "Pro" upgrade) are processed entirely by the <strong>Google Play billing system</strong>. We only receive a confirmation of your purchase status; we never see or store your card or payment details.
     </p>
 
-    <h3>c) Data from Your Device (Automatically Collected)</h3>
+    <h3>c) Card Images, Camera and Photos</h3>
+    <p>
+        To scan a business card, the Application accesses your device camera or photo library so you can capture or select a card image. Images are used to extract text on your device using on-device text recognition (OCR). We do not upload the raw card image to our servers for storage.
+    </p>
+
+    <h3>d) AI Processing of Scanned Text</h3>
+    <p>
+        To automatically identify fields such as name, job title, company, phone, email, website and address, the text extracted from your scanned card is securely sent to our cloud service, which uses <strong>Google Cloud Vertex AI (Gemini)</strong> for entity extraction. This text is processed to provide the extraction feature and the structured result is returned to you and saved with your account. We do not use your scanned data to train third-party AI models.
+    </p>
+
+    <h3>e) Contacts</h3>
+    <p>
+        With your explicit permission, the Application can save a scanned card to your device's address book ("Save to Contacts"). This is an on-device action. We do <strong>not</strong> read, collect, or upload your existing contacts.
+    </p>
+
+    <h3>f) Advertising Data</h3>
+    <p>
+        We display ads through <strong>Google AdMob</strong>. To serve and measure ads, AdMob may collect and use your device's Advertising ID and related device/usage information. You can reset or limit your Advertising ID at any time in your device settings. For users in the EEA and UK, we present a consent choice (via Google's User Messaging Platform) before serving personalized ads, and you can change your choice anytime from the app's "Ad Privacy Settings" menu. Learn more at <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a>.
+    </p>
+
+    <h3>g) Data from Your Device (Automatically Collected)</h3>
     <p>
         We may automatically collect device information (such as your mobile device ID, model, and manufacturer), operating system, version information, and IP address.
     </p>
 
-    <h3>d) Data from Cloud Functions and Firestore</h3>
+    <h3>h) Data from Cloud Functions and Firestore</h3>
     <p>
         We store and process the data you create within the application, such as your collections, records, and related content, on Google's Firebase platform (Firestore and Cloud Functions). This data is linked to your user account.
     </p>
@@ -96,7 +116,9 @@
     </p>
     <ul>
         <li>Create and manage your account.</li>
-        <li>Process your payments and subscriptions.</li>
+        <li>Process optional one-time in-app purchases (via Google Play).</li>
+        <li>Extract structured contact fields from your scanned cards.</li>
+        <li>Display and measure advertising through Google AdMob.</li>
         <li>Enable user-to-user communications and collaboration within your collections.</li>
         <li>Email you regarding your account or order.</li>
         <li>Monitor and analyze usage and trends to improve your experience with the Application.</li>
@@ -120,8 +142,10 @@
         We may share your information with third parties that perform services for us or on our behalf, including:
     </p>
     <ul>
-        <li><strong>Payment Processing:</strong> Razorpay (for handling subscriptions)</li>
-        <li><strong>Cloud Hosting & Backend Services:</strong> Google Firebase (for authentication, database, and cloud functions)</li>
+        <li><strong>Payments / In-App Purchases:</strong> Google Play billing</li>
+        <li><strong>Advertising:</strong> Google AdMob (ad serving and measurement)</li>
+        <li><strong>AI Text Extraction:</strong> Google Cloud Vertex AI (Gemini)</li>
+        <li><strong>Cloud Hosting &amp; Backend Services:</strong> Google Firebase (authentication, database, and cloud functions)</li>
     </ul>
     <p>
         These third-party service providers have their own privacy policies in respect to the information we are required to provide to them for your purchase-related transactions.
