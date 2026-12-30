@@ -55,7 +55,7 @@
 
 <div class="container">
     <h1>Privacy Policy for Business Card Scanner</h1>
-    <p><strong>Last Updated:</strong> July 28, 2026</p>
+    <p><strong>Last Updated:</strong> December 30, 2026</p>
 
     <h2>1. Introduction</h2>
     <p>
@@ -82,12 +82,12 @@
 
     <h3>c) Card Images, Camera and Photos</h3>
     <p>
-        To scan a business card, the Application accesses your device camera or photo library so you can capture or select a card image. Images are used to extract text on your device using on-device text recognition (OCR). We do not upload the raw card image to our servers for storage.
+        To scan a business card, the Application accesses your device camera or photo library so you can capture or select a card image. By default, the text is read on your device using on-device text recognition (OCR) and the image is not uploaded. If you turn on the option "Arabic, Urdu or Russian cards", the photo of the card is sent through our cloud service to Google's AI service, because your device cannot read these scripts. The option is off by default. Our server does not store the photo. Cards scanned without an internet connection stay on your device until they are read or you delete them.
     </p>
 
     <h3>d) AI Processing of Scanned Text</h3>
     <p>
-        To automatically identify fields such as name, job title, company, phone, email, website and address, the text extracted from your scanned card is securely sent to our cloud service, which uses <strong>Google Cloud Vertex AI (Gemini)</strong> for entity extraction. This text is processed to provide the extraction feature and the structured result is returned to you and saved with your account. We do not use your scanned data to train third-party AI models.
+        To automatically identify fields such as name, job title, company, phone, email, website and address, the text extracted from your scanned card (or the photo, if you turned on the option above) is securely sent to our cloud service, which uses <strong>Google Cloud Vertex AI (Gemini)</strong> for entity extraction. It is processed to provide the extraction feature, and the structured result is returned to you and saved with your account when you save the contact. If you scan a card without signing in, the result stays on your device until you sign in and save it. To limit the number of scans without signing in, the Application sends a random ID created for this purpose, which we use to count the scans of the day. We do not use your scanned data to train third-party AI models.
     </p>
 
     <h3>e) Contacts</h3>
@@ -110,6 +110,16 @@
         We store and process the data you create within the application, such as your collections, records, and related content, on Google's Firebase platform (Firestore and Cloud Functions). This data is linked to your user account.
     </p>
 
+    <h3>i) Notifications</h3>
+    <p>
+        If you allow notifications, we store a notification ID for your device and your app language with your account, so that we can tell you about tables shared with you and replies to your support tickets. Notifications are delivered through <strong>Firebase Cloud Messaging</strong>. The notification ID is deleted when you delete your account. You can turn notifications off at any time in your device settings.
+    </p>
+
+    <h3>j) Data That Stays on Your Device</h3>
+    <p>
+        Reminders and the details of your digital card (QR code) are stored only on your device. They are not sent to our servers.
+    </p>
+
     <h2>3. Use of Your Information</h2>
     <p>
         Having accurate information about you permits us to provide you with a smooth, efficient, and customized experience. Specifically, we may use information collected about you via the Application to:
@@ -122,7 +132,7 @@
         <li>Enable user-to-user communications and collaboration within your collections.</li>
         <li>Email you regarding your account or order.</li>
         <li>Monitor and analyze usage and trends to improve your experience with the Application.</li>
-        <li>Notify you of updates to the Application.</li>
+        <li>Notify you of updates to the Application, tables shared with you and replies to your support tickets.</li>
         <li>Perform other business activities as needed.</li>
         <li>Prevent fraudulent transactions, monitor against theft, and protect against criminal activity.</li>
     </ul>
@@ -144,8 +154,8 @@
     <ul>
         <li><strong>Payments / In-App Purchases:</strong> Google Play billing</li>
         <li><strong>Advertising:</strong> Google AdMob (ad serving and measurement)</li>
-        <li><strong>AI Text Extraction:</strong> Google Cloud Vertex AI (Gemini)</li>
-        <li><strong>Cloud Hosting &amp; Backend Services:</strong> Google Firebase (authentication, database, and cloud functions)</li>
+        <li><strong>AI Text Extraction:</strong> Google Cloud Vertex AI (Gemini), for card text and, if you turn on the option, card photos</li>
+        <li><strong>Cloud Hosting &amp; Backend Services:</strong> Google Firebase (authentication, database, cloud functions, and notifications)</li>
     </ul>
     <p>
         These third-party service providers have their own privacy policies in respect to the information we are required to provide to them for your purchase-related transactions.
